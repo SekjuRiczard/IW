@@ -1,3 +1,5 @@
+# Zadanie 4. Spójność UC ↔ ERD
+
 # a) & b) Identyfikacja 4 niespójności i plan naprawy
 
 ## 1. Brak danych uwierzytelniających do logowania
